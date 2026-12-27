@@ -1,0 +1,7 @@
+{
+  // Only public/ is uploaded. There is no server code and no database:
+  // on Cloudflare, each visitor's work stays in their own browser.
+  "name": "creator-pre-requisite",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public" }
+}

@@ -1,0 +1,18 @@
+{
+  "storage": "browser",
+  "start": "",
+  "end": "",
+  "targets": { "idea": 60, "page": 20, "take": 30, "save": 100 },
+  "aspects": ["Writing", "Speaking", "Design", "Storytelling", "Editing", "Judging"],
+  "prompts": [
+    "What do people in your field get wrong most often?",
+    "What did you believe a year ago that you don't believe now?",
+    "Explain one thing you did this week to a friend outside your work.",
+    "What popular advice would you argue against?",
+    "What is worth doing by hand, even when a machine can do it?"
+  ],
+  "tools": {
+    "write": { "url": "", "start": "" },
+    "speak": { "url": "", "start": "" }
+  }
+}

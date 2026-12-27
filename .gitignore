@@ -1,0 +1,8 @@
+# Everything personal lives in data/: your saves, pages, takes, pictures and config.
+/data/
+.DS_Store
+.env
+.env.*
+node_modules/
+.wrangler/
+*.log

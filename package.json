@@ -1,0 +1,15 @@
+{
+  "name": "creator-pre-requisite",
+  "version": "0.1.0",
+  "description": "A daily practice desk for the month before you start posting: collect, write, speak, record.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "check-data": "node check-data.js",
+    "test": "node --test",
+    "deploy": "npx wrangler deploy"
+  }
+}
